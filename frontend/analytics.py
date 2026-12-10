@@ -22,31 +22,22 @@ def render_analytics(user_id):
         return
 
     columns = [
-
         "id",
-
         "user_id",
-
         "material_id",
-
         "scope",
-
         "chapter",
-
         "difficulty",
-
+        "grade_level",
+        "age_group",
         "total_questions",
-
         "correct_answers",
-
         "score",
-
         "questions",
-
         "answers",
-
-        "created_at"
-
+        "created_at",
+        "timed",
+        "time_limit_sec",
     ]
 
     df = pd.DataFrame(
@@ -150,6 +141,8 @@ def render_analytics(user_id):
             "created_at",
             "scope",
             "chapter",
+            "grade_level",
+            "age_group",
             "difficulty",
             "total_questions",
             "correct_answers",
